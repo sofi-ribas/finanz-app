@@ -1,11 +1,14 @@
 {
- "code": 22,
- "name": "0.22",
- "file": "finanz-0.22.apk",
- "size": 1133627,
- "sha256": "6adce93a500b903f1b27caaf27713a8b174a11b0f625545081a6eb116c4b17cd",
+ "code": 23,
+ "name": "0.23",
+ "file": "finanz-0.23.apk",
+ "size": 1154107,
+ "sha256": "5e6e5029b364072a7e7ab48afd793e4b361fc1aee29486650c9b185057891f11",
  "news": [
-  "Mudar a categoria vale só para aquele gasto. Para o app aprender e mudar os outros, ligue \"Aprender e mudar em todos\".",
-  "A aba Trabalho abre no mês atual."
+  "A Home abre com \"Vou conseguir pagar tudo?\" e mostra os compromissos do mês da fatura, por data.",
+  "O valor livre para gastar olha o mês e a próxima fatura, e vale o menor.",
+  "Conta que varia, como água e luz, é reconhecida mesmo com outro valor ou nome.",
+  "Salário ou conta fixa que muda de nome não conta mais duas vezes.",
+  "Pix devolvido não conta como ganho, e o cofrinho aparece em \"Dinheiro guardado\"."
  ]
 }
