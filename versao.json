@@ -1,0 +1,11 @@
+{
+ "code": 22,
+ "name": "0.22",
+ "file": "finanz-0.22.apk",
+ "size": 1133627,
+ "sha256": "6adce93a500b903f1b27caaf27713a8b174a11b0f625545081a6eb116c4b17cd",
+ "news": [
+  "Mudar a categoria vale só para aquele gasto. Para o app aprender e mudar os outros, ligue \"Aprender e mudar em todos\".",
+  "A aba Trabalho abre no mês atual."
+ ]
+}
