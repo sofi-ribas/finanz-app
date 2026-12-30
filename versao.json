@@ -1,14 +1,14 @@
 {
- "code": 23,
- "name": "0.23",
- "file": "finanz-0.23.apk",
- "size": 1154107,
- "sha256": "5e6e5029b364072a7e7ab48afd793e4b361fc1aee29486650c9b185057891f11",
+ "code": 24,
+ "name": "0.24",
+ "file": "finanz-0.24.apk",
+ "size": 1166395,
+ "sha256": "e7ef1ef101ec63768d3c8441dba6a34edc92b7f30e2c883e1393dea71c09855f",
  "news": [
-  "A Home abre com \"Vou conseguir pagar tudo?\" e mostra os compromissos do mês da fatura, por data.",
-  "O valor livre para gastar olha o mês e a próxima fatura, e vale o menor.",
-  "Conta que varia, como água e luz, é reconhecida mesmo com outro valor ou nome.",
-  "Salário ou conta fixa que muda de nome não conta mais duas vezes.",
-  "Pix devolvido não conta como ganho, e o cofrinho aparece em \"Dinheiro guardado\"."
+  "O Google Wallet entra em \"Seus bancos\": o .finanz lê o aviso de cada pagamento e lança no banco e no meio que o texto diz.",
+  "Pagamento avisado pelo Google Wallet e pelo banco conta uma vez só.",
+  "Quem paga parte de uma conta todo mês aparece em \"A receber\" também nos próximos meses.",
+  "A parte de quem divide uma conta é esperada no dia em que a pessoa costuma pagar.",
+  "A Home mostra o atraso das caixinhas, fora da conta."
  ]
 }
