@@ -1,14 +1,12 @@
 {
- "code": 24,
- "name": "0.24",
- "file": "finanz-0.24.apk",
- "size": 1166395,
- "sha256": "e7ef1ef101ec63768d3c8441dba6a34edc92b7f30e2c883e1393dea71c09855f",
+ "code": 25,
+ "name": "0.25",
+ "file": "finanz-0.25.apk",
+ "size": 1170491,
+ "sha256": "94d25e6f43897272ee2ac4d885ac7287f501828614ffa1cdce8b6efa36c2fb00",
  "news": [
-  "O Google Wallet entra em \"Seus bancos\": o .finanz lê o aviso de cada pagamento e lança no banco e no meio que o texto diz.",
-  "Pagamento avisado pelo Google Wallet e pelo banco conta uma vez só.",
-  "Quem paga parte de uma conta todo mês aparece em \"A receber\" também nos próximos meses.",
-  "A parte de quem divide uma conta é esperada no dia em que a pessoa costuma pagar.",
-  "A Home mostra o atraso das caixinhas, fora da conta."
+  "O app abre as telas e salva bem mais rápido.",
+  "Os avisos dos bancos para conferir têm um lugar só deles na Home.",
+  "Categorias e contas que passaram do limite, ou estão perto, ficam no sininho: toque para ver os gastos."
  ]
 }
