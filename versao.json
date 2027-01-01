@@ -1,12 +1,13 @@
 {
- "code": 25,
- "name": "0.25",
- "file": "finanz-0.25.apk",
- "size": 1170491,
- "sha256": "94d25e6f43897272ee2ac4d885ac7287f501828614ffa1cdce8b6efa36c2fb00",
+ "code": 26,
+ "name": "0.26",
+ "file": "finanz-0.26.apk",
+ "size": 1186875,
+ "sha256": "aa5b2429233ce6f272695d7fe698f5579a5ae87d70c1c1d8bcb14a920aa80feb",
  "news": [
-  "O app abre as telas e salva bem mais rápido.",
-  "Os avisos dos bancos para conferir têm um lugar só deles na Home.",
-  "Categorias e contas que passaram do limite, ou estão perto, ficam no sininho: toque para ver os gastos."
+  "Do dia 1º ao 10, o app mostra só o que já é certo, sem avisos baseados em previsão.",
+  "A previsão olha suas contas como um todo e dá mais peso aos meses recentes.",
+  "Tirar quem paga parte atualiza tudo, e dá para dizer que um valor não vem mais.",
+  "As telas se atualizam sozinhas quando chega aviso do banco ou vira o dia."
  ]
 }
